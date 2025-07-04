@@ -1,5 +1,15 @@
 # Database Schema Documentation
 
+## Overview
+
+This document outlines the complete database schema for our Yelp clone application. The schema is designed to support a full-featured business review platform where users can discover local businesses, write reviews, upload images, and connect with friends. 
+
+The database consists of 7 core tables that handle user management, business listings, reviews, categorization, and image storage. Key features supported include business CRUD operations, user reviews with ratings, search and filtering by name/category/price, image management for both businesses and reviews, Google Maps integration for location services, and a friendship system for social features.
+
+The schema follows relational database best practices with proper normalization, foreign key constraints, and indexing for optimal performance. All tables include timestamp tracking for audit purposes and are designed to scale efficiently as the platform grows.
+
+## Tables
+
 ## users
 
 | Column Name | Data Type | Details |
