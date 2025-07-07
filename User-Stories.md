@@ -133,7 +133,7 @@ As a logged-in user, I want to upload images for a business I visited.
 
 **So that** I can share visuals of the business with otheres
 
-## Delete Images
+### Delete Images
 As a logged-in user, I want to delete images I uploaded.
 **When viewing my photo gallery:**
 - I can click "Delete" on my own photos.
