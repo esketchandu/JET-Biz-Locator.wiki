@@ -8,6 +8,10 @@ The database consists of 7 core tables that handle user management, business lis
 
 The schema follows relational database best practices with proper normalization, foreign key constraints, and indexing for optimal performance. All tables include timestamp tracking for audit purposes and are designed to scale efficiently as the platform grows.
 
+## Database Schema Diagram
+![Database Schema Diagram](./db_schema_diagram.png)
+*Entity Relationship Diagram showing all tables and their relationships*
+
 ## Tables
 
 ## users
@@ -117,3 +121,5 @@ The schema follows relational database best practices with proper normalization,
 | is_primary | BOOLEAN | Default: false, Primary review photo for display |
 | created_at | TIMESTAMP | Default: CURRENT_TIMESTAMP |
 | updated_at | TIMESTAMP | Default: CURRENT_TIMESTAMP |
+
+
