@@ -1,3 +1,5 @@
+This is a WIP. But this is the General idea of where things are and how to the layout will look like.
+Notes are added to give a better understanding of what's going on.
 ![image](https://github.com/user-attachments/assets/2fb92e7b-8952-497b-8260-f5b9f18a947e)
 ![image](https://github.com/user-attachments/assets/a10c4846-6ff9-47d2-bdd6-929ad967fdb6)
 ![image](https://github.com/user-attachments/assets/28016e52-48a1-4233-a4f9-601cfe39218c)
