@@ -75,14 +75,14 @@ As a logged-in user who owns a business, I want to delete it.
 
 ## **View Reviews**
 
-### `Create Review`
+### Create Review
 As a logged-in user, I want to leave a revew for a business.
 **When I'm on** `/businesses/:id:`
 - I can click “Write a Review,” give a star rating (1–5), title, and written content.
 
 **So that** I can share my experience with others.
 
-## `View Reviews`
+## View Reviews
 As any user, I want to read reviews for a business.
 
 **When I'm on** /businesses/:id:
@@ -105,3 +105,47 @@ When I'm on /businesses/:id:
 
 **So that** I can remove feedback I no longer agree with.
 
+## **Search & Filter**
+
+### **Search Business**
+
+As any user, I want to search by business name or keyword.
+**When I'm using the search bar**
+- I see martching businesses in a dropdown or reesults page.
+
+**So that** I can find places I'm looking for quickly.
+
+### **Filter Businesses**
+
+As any user, I want to filter results by each category, rating, price.
+**When I use filters on the home or business page:**
+- The list updates to show matching businesses.
+
+**So that** I can narrow down my choices based on preferences.
+
+## Images
+
+### Upload Images
+
+As a logged-in user, I want to upload images for a business I visited.
+**When I'm on** `/businesses/:id:`
+- I can click "Add Photo" to upload a file
+
+**So that** I can share visuals of the business with otheres
+
+## Delete Images
+As a logged-in user, I want to delete images I uploaded.
+**When viewing my photo gallery:**
+- I can click "Delete" on my own photos.
+
+**So that** I can delete my image if I uploaded the wrong one or changed my mind.
+
+## Helpful Votes(Bonus)
+
+### Mark Review as Helpful
+As a logged-in user, I want to vote a review as helpful.
+
+**On a business's review section:**
+- I can click "Helpful" and the count goes up.
+
+**So that** others can see which reviews are most useful.
