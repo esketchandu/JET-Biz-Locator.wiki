@@ -85,7 +85,7 @@ As a logged-in user, I want to leave a revew for a business.
 ## View Reviews
 As any user, I want to read reviews for a business.
 
-**When I'm on** /businesses/:id:
+**When I'm on** `/businesses/:id:`
 - I can see all reviews sorted by newest and most helpful.
 - Each review shows the user, star rating, date, and text.
 
@@ -93,14 +93,14 @@ As any user, I want to read reviews for a business.
 
 ## **Edit Review**
 As a logged-in user, I want to update a review I wrote.
-**When I'm on** /businesses/:id:
+**When I'm on** `/businesses/:id:`
 - I can click "Edit" on my review and update the rating or text.
 
 **So that** I can reflect a more recent experience and fix errors.
 
 ## **Delete Review**
 As a logged-in user, I want to delete my review.
-When I'm on /businesses/:id:
+When I'm on `/businesses/:id:`
 - I can click "Delete" on my review.
 
 **So that** I can remove feedback I no longer agree with.
