@@ -73,7 +73,7 @@ As a logged-in user who owns a business, I want to delete it.
 **So that** I can take down the listing if I close the business or added it by mistake.
 
 
-## **View Reviews**
+## **Reviews**
 
 ### Create Review
 As a logged-in user, I want to leave a revew for a business.
@@ -82,7 +82,7 @@ As a logged-in user, I want to leave a revew for a business.
 
 **So that** I can share my experience with others.
 
-## View Reviews
+### **View Reviews**
 As any user, I want to read reviews for a business.
 
 **When I'm on** `/businesses/:id:`
