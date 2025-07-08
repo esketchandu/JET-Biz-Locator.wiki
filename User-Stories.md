@@ -59,7 +59,7 @@ As any user, I want to browse all listsed businesses.
 
 ### Edit Business
 As a logged-in user who owns a business, I want to edit it.
-**When I'm on** `/business/:id:`
+**When I'm on** `/business/current`
 - I can click "Edit" or update the business info.
 
 **So that** I can keep my listing accurate.
@@ -67,7 +67,7 @@ As a logged-in user who owns a business, I want to edit it.
 ### Delete Business
 As a logged-in user who owns a business, I want to delete it.
 
-**When I'm on** `/business/:id:`
+**When I'm on** `/business/current`
 - I can click "Delete" and confirm to remove the business.
 
 **So that** I can take down the listing if I close the business or added it by mistake.
