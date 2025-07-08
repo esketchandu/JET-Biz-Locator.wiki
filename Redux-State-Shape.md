@@ -6,7 +6,7 @@
     currentUser: {
       id: 1,
       username: "demo_user",
-      email: "demo@yelpclone.com",
+      email: "demo@users.io",
       profile_picture: "url_to_image.jpg"
     },
     errors: []
@@ -15,7 +15,7 @@
     1: {
       id: 1,
       username: "demo_user",
-      email: "demo@yelpclone.com",
+      email: "demo@users.io",
       join_date: "2023-01-15",
       review_count: 42,
       profile_picture: "url_to_image.jpg"
