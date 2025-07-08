@@ -43,7 +43,7 @@ Creates a new user account and returns the user's information with authenticatio
       "user": {
         "id": 1,
         "username": "johndoug",
-        "email": "johndoug@example.com",
+        "email": "johndoug@users.io",
         "first_name": "John",
         "last_name": "Doug",
         "profile_image_url": null,
@@ -101,7 +101,7 @@ Logs in a current user with valid credentials and returns the current user's inf
 
     ```json
     {
-      "email": "john@example.com",
+      "email": "johndoug@users.io",
       "password": "password123"
     }
     ```
@@ -117,7 +117,7 @@ Logs in a current user with valid credentials and returns the current user's inf
       "user": {
         "id": 1,
         "username": "johndoug",
-        "email": "john@example.com",
+        "email": "johndoug@users.io",
         "first_name": "John",
         "last_name": "Doug",
         "profile_image_url": null,
@@ -213,7 +213,7 @@ Returns the current user's information if authenticated.
       "user": {
         "id": 1,
         "username": "johndoug",
-        "email": "johndoug@example.com",
+        "email": "johndoug@users.io",
         "first_name": "John",
         "last_name": "Doug",
         "profile_image_url": null,
@@ -308,7 +308,7 @@ Updates the current user's profile information.
     {
       "id": 1,
       "username": "johndoug",
-      "email": "johndoug@example.com",
+      "email": "johndoug@users.io",
       "first_name": "John",
       "last_name": "Doug",
       "profile_image_url": "https://example.com/new-profile.jpg",
@@ -356,7 +356,7 @@ Returns all businesses with pagination.
       "businesses": [
         {
           "id": 1,
-          "name": "Joe's Pizza",
+          "name": "John's Pizza",
           "description": "Best pizza in town",
           "address": "123 Main St",
           "city": "San Francisco",
@@ -372,7 +372,7 @@ Returns all businesses with pagination.
           "categories": ["Restaurant", "Italian"],
           "owner": {
             "id": 2,
-            "username": "pizzajoe"
+            "username": "pizzajohn"
           },
           "created_at": "2024-01-10T09:15:00Z"
         }
@@ -405,7 +405,7 @@ Returns detailed information about a specific business.
     ```json
     {
       "id": 1,
-      "name": "Joe's Pizza",
+      "name": "John's Pizza",
       "description": "Best pizza in town with fresh ingredients",
       "address": "123 Main St",
       "city": "San Francisco",
@@ -413,8 +413,8 @@ Returns detailed information about a specific business.
       "zip_code": "94102",
       "country": "USA",
       "phone": "(555) 123-4567",
-      "website": "https://joespizza.com",
-      "email": "info@joespizza.com",
+      "website": "https://johnspizza.com",
+      "email": "info@johnspizza.com",
       "price_range": 2,
       "latitude": 37.7749,
       "longitude": -122.4194,
@@ -432,9 +432,9 @@ Returns detailed information about a specific business.
       "categories": ["Restaurant", "Italian"],
       "owner": {
         "id": 2,
-        "username": "pizzajoe",
-        "first_name": "Joe",
-        "last_name": "Martinez"
+        "username": "pizzajohn",
+        "first_name": "John",
+        "last_name": "Doug"
       },
       "created_at": "2024-01-10T09:15:00Z",
       "updated_at": "2024-01-15T16:45:00Z"
@@ -468,7 +468,7 @@ Creates a new business listing.
 
     ```json
     {
-      "name": "Joe's Pizza",
+      "name": "John's Pizza",
       "description": "Best pizza in town",
       "address": "123 Main St",
       "city": "San Francisco",
@@ -476,8 +476,8 @@ Creates a new business listing.
       "zip_code": "94102",
       "country": "USA",
       "phone": "(555) 123-4567",
-      "website": "https://joespizza.com",
-      "email": "info@joespizza.com",
+      "website": "https://johnspizza.com",
+      "email": "info@johnspizza.com",
       "price_range": 2,
       "latitude": 37.7749,
       "longitude": -122.4194,
@@ -501,7 +501,7 @@ Creates a new business listing.
     ```json
     {
       "id": 1,
-      "name": "Joe's Pizza",
+      "name": "John's Pizza",
       "description": "Best pizza in town",
       "address": "123 Main St",
       "city": "San Francisco",
@@ -509,8 +509,8 @@ Creates a new business listing.
       "zip_code": "94102",
       "country": "USA",
       "phone": "(555) 123-4567",
-      "website": "https://joespizza.com",
-      "email": "info@joespizza.com",
+      "website": "https://johnspizza.com",
+      "email": "info@johnspizza.com",
       "price_range": 2,
       "latitude": 37.7749,
       "longitude": -122.4194,
@@ -580,7 +580,7 @@ Search and filter businesses by various criteria.
       "businesses": [
         {
           "id": 1,
-          "name": "Joe's Pizza",
+          "name": "John's Pizza",
           "description": "Best pizza in town",
           "address": "123 Main St",
           "city": "San Francisco",
@@ -639,13 +639,13 @@ Returns all reviews for a specific business.
           "id": 1,
           "rating": 5,
           "title": "Amazing pizza!",
-          "content": "This place has the best pizza I've ever had. The crust was perfect and the toppings were fresh.",
+          "content": "This place has the best pizza I have ever had. The crust was perfect and the toppings were fresh.",
           "created_at": "2024-01-15T10:30:00Z",
           "updated_at": "2024-01-15T10:30:00Z",
           "user": {
             "id": 3,
             "username": "foodlover",
-            "first_name": "Jane",
+            "first_name": "James",
             "last_name": "Smith"
           },
           "images": [
@@ -659,7 +659,7 @@ Returns all reviews for a specific business.
       ],
       "business": {
         "id": 1,
-        "name": "Joe's Pizza"
+        "name": "John's Pizza"
       },
       "pagination": {
         "page": 1,
