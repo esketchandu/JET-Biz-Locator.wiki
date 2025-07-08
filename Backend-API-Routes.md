@@ -842,3 +842,14 @@ Uploads an image for a review.
       "message": "You can only upload images to your own reviews"
     }
     ```
+## Status Codes
+
+- **200 OK** - Successful GET, PUT requests
+- **201 Created** - Successful POST requests
+- **204 No Content** - Successful DELETE requests
+- **400 Bad Request** - Validation errors, malformed requests
+- **401 Unauthorized** - Authentication required
+- **403 Forbidden** - Access denied
+- **404 Not Found** - Resource not found
+- **409 Conflict** - Duplicate resource (e.g., user already reviewed business)
+- **500 Internal Server Error** - Server errors
