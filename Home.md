@@ -41,8 +41,7 @@ Navigate to detailed documentation here:
 ## 💻 **Tech Stack** 
 **Frontend**  
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react)  
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux)  
-![MaterialUI](https://img.shields.io/badge/Material_UI-0081CB?style=flat&logo=mui)  
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux)   
 
 **Backend**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python)  
