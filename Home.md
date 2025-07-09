@@ -57,11 +57,13 @@ Navigate to detailed documentation here:
 ## 🛠️ Getting Started  
 To set up the project locally:  
 
+*This may change*
 ### Frontend Setup
 cd frontend
 npm install
 npm start
 
+*This may change*
 ### Backend Setup
 cd backend
 pip install -r requirements.txt
@@ -72,9 +74,8 @@ flask run
 ---
 
 ## 👨‍💻 Contributors  
-| Role       | Name          | Contact                     |
-|------------|---------------|-----------------------------|
-| Frontend   | [Your Name]   | your.email@example.com      |
-| Backend    | [Teammate]    | teammate@example.com        |
+- Tyler
+- Eskender
+- James
 
-*Created with ❤️ during [Bootcamp Name] - 2024*  
+---
