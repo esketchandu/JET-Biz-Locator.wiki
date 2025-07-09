@@ -1,6 +1,6 @@
-# 🌟 TasteBuds - Yelp Clone  
+# 🌟 (What should the Name be?) - Yelp Clone  
 
-Welcome to the **TasteBuds** Wiki! This project is a Yelp-inspired platform developed as part of our bootcamp assessment. Below you'll find all the documentation needed to understand our application's architecture, features, and development progress.  
+Welcome to the **(What should the Name be?)** Wiki! This project is a Yelp-inspired platform. Below you'll find all the documentation needed to understand our application's architecture, features, and development progress.  
 
 ---
 
@@ -14,7 +14,7 @@ Welcome to the **TasteBuds** Wiki! This project is a Yelp-inspired platform deve
 ---
 
 ## 🚀 Project Overview  
-**TasteBuds** is a full-stack web application that allows users to:  
+**(What should the Name be?)** is a full-stack web application that allows users to:  
 - Discover and review local businesses (restaurants, cafes, etc.)  
 - Filter businesses by categories, ratings, and location  
 - Create and manage their profiles  
