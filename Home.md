@@ -1,6 +1,6 @@
 # 🌟 **?** - Yelp Clone  
 
-Welcome to the **?** Wiki! This project is a Yelp-inspired platform developed as part of our bootcamp assessment. Below you'll find all the documentation needed to understand our application's architecture, features, and development progress.  
+Welcome to the **?** Wiki! This project is a Yelp-inspired platform Below you'll find all the documentation needed to understand our application's architecture, features, and development progress.  
 
 ---
 
