@@ -60,3 +60,24 @@ git clone [repository-url]
 cd tastebuds
 npm install
 npm start
+```
+👨‍💻 Contributors
+
+<html>
+<body>
+<!--StartFragment-->
+Role | Name | Contact
+-- | -- | --
+Frontend | [Your Name] | your.email@example.com
+Backend | [Teammate] | teammate@example.com
+
+<!--EndFragment-->
+</body>
+</html>Role	Name	Contact
+Frontend	[Your Name]	[your.email@example.com](https://mailto:your.email@example.com/)
+Backend	[Teammate]	[teammate@example.com](https://mailto:teammate@example.com/)
+
+
+
+
+
