@@ -47,11 +47,12 @@ When I'm on the `/business/new` page:
 - I can fill in the business name, address, category, description, and price level.
 - I can optionally upload photos.
 
-So that my business appears in search results and other users can leave reviews.
+So that my business is visible to other users and open for reviews.
 
 ### View Businesses
 As any user, I want to browse all listsed businesses.
-**When I'm on** `/`(homepage) or `/business` page:
+
+**When I'm on** `/`(homepage) or `/businesses` page:
 - I can view businesses in a list or grid layout
 - Each business card shows its name, average star rating, category, and preview image.
 
@@ -90,6 +91,15 @@ As any user, I want to read reviews for a business.
 - Each review shows the user, star rating, date, and text.
 
 **So that** I can judge if a business is worth visiting.
+
+## **Add Review**
+As a logged-in user, I want to write a review for a bsuiness.
+
+When I'm on `/businesses/:id:`
+- I can rate a business (1 to 5 stars), write a review, and post it.
+
+So that I can share my experience with others.
+
 
 ## **Edit Review**
 As a logged-in user, I want to update a review I wrote.
@@ -133,6 +143,14 @@ As a logged-in user, I want to upload images for a business I visited.
 
 **So that** I can share visuals of the business with otheres
 
+### View Business Images
+As any user, I want to view phootos of a business.
+
+When I'm on `/businesses/:id:`
+- I can brows all images posted by users.
+
+So that I can visually assess the place before visiting.
+
 ### Delete Images
 As a logged-in user, I want to delete images I uploaded.
 **When viewing my photo gallery:**
@@ -140,12 +158,29 @@ As a logged-in user, I want to delete images I uploaded.
 
 **So that** I can delete my image if I uploaded the wrong one or changed my mind.
 
-## Helpful Votes(Bonus)
 
-### Mark Review as Helpful
-As a logged-in user, I want to vote a review as helpful.
+## View Business Location on Map (Bonus)
+As an user, I want to see business locations on a map.
 
-**On a business's review section:**
-- I can click "Helpful" and the count goes up.
+When I'm on the business detail page:
+- I can view a map with a pin marking the address.
 
-**So that** others can see which reviews are most useful.
+So that I can plan my visit easily.
+
+### Add Friends (Bonus)
+
+As a logged-in user, I want to add other users as friends.
+
+On a user's profile or search results:
+- I can click "Add Friend".
+
+so that I can connect with people I trust
+
+
+### View Friends (Bonus)
+As a logged-in user, I want to see reviews written by my friends.
+
+On the homepage or business pages:
+- I can filter or highlight reviews written by people I've added.
+
+So that I can rely on opinions from people I know.
