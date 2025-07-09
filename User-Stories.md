@@ -159,7 +159,7 @@ As a logged-in user, I want to delete images I uploaded.
 **So that** I can delete my image if I uploaded the wrong one or changed my mind.
 
 
-## View Business Location on Map (Bonus)
+### View Business Location on Map (Bonus)
 As an user, I want to see business locations on a map.
 
 When I'm on the business detail page:
