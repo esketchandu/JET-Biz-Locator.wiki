@@ -1,20 +1,20 @@
-# 🌟 (What should the Name be?) - Yelp Clone  
+# 🌟 **?** - Yelp Clone  
 
-Welcome to the **(What should the Name be?)** Wiki! This project is a Yelp-inspired platform. Below you'll find all the documentation needed to understand our application's architecture, features, and development progress.  
-
----
-
-## 📖 Table of Contents  
-1. [Project Overview](#project-overview)  
-2. [Quick Links](#quick-links)  
-3. [Tech Stack](#tech-stack)  
-4. [Getting Started](#getting-started)  
-5. [Contributors](#contributors)  
+Welcome to the **?** Wiki! This project is a Yelp-inspired platform developed as part of our bootcamp assessment. Below you'll find all the documentation needed to understand our application's architecture, features, and development progress.  
 
 ---
 
-## 🚀 Project Overview  
-**(What should the Name be?)** is a full-stack web application that allows users to:  
+## 📖 **Table of Contents**  
+1. [Project Overview](#-project-overview)  
+2. [Quick Links](#-quick-links)  
+3. [Tech Stack](#-tech-stack)  
+4. [Getting Started](#-getting-started)  
+5. [Contributors](#-contributors)  
+
+---
+
+## 🚀 **Project Overview**  
+**?** is a full-stack web application that allows users to:  
 - Discover and review local businesses (restaurants, cafes, etc.)  
 - Filter businesses by categories, ratings, and location  
 - Create and manage their profiles  
@@ -24,7 +24,7 @@ Welcome to the **(What should the Name be?)** Wiki! This project is a Yelp-inspi
 
 ---
 
-## 🔗 Quick Links  
+## 🔗 **Quick Links**  
 Navigate to detailed documentation here:  
 
 | Documentation          | Description                                  |
@@ -38,7 +38,7 @@ Navigate to detailed documentation here:
 
 ---
 
-## 💻 Tech Stack  
+## 💻 **Tech Stack** 
 **Frontend**  
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react)  
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux)  
@@ -54,7 +54,7 @@ Navigate to detailed documentation here:
 
 ---
 
-## 🛠️ Getting Started  
+## 🛠️ **Getting Started**  
 To set up the project locally:  
 
 *This may change*
@@ -73,7 +73,7 @@ flask run
 
 ---
 
-## 👨‍💻 Contributors  
+## 👨‍💻 **Contributors**  
 - Tyler
 - Eskender
 - James
