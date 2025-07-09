@@ -92,7 +92,7 @@ As any user, I want to read reviews for a business.
 
 **So that** I can judge if a business is worth visiting.
 
-## **Add Review**
+### **Add Review**
 As a logged-in user, I want to write a review for a bsuiness.
 
 When I'm on `/businesses/:id:`
@@ -101,14 +101,14 @@ When I'm on `/businesses/:id:`
 So that I can share my experience with others.
 
 
-## **Edit Review**
+### **Edit Review**
 As a logged-in user, I want to update a review I wrote.
 **When I'm on** `/businesses/:id:`
 - I can click "Edit" on my review and update the rating or text.
 
 **So that** I can reflect a more recent experience and fix errors.
 
-## **Delete Review**
+### **Delete Review**
 As a logged-in user, I want to delete my review.
 When I'm on `/businesses/:id:`
 - I can click "Delete" on my review.
@@ -158,6 +158,7 @@ As a logged-in user, I want to delete images I uploaded.
 
 **So that** I can delete my image if I uploaded the wrong one or changed my mind.
 
+---
 
 ### View Business Location on Map (Bonus)
 As an user, I want to see business locations on a map.
@@ -184,3 +185,7 @@ On the homepage or business pages:
 - I can filter or highlight reviews written by people I've added.
 
 So that I can rely on opinions from people I know.
+
+
+
+
