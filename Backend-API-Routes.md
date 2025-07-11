@@ -17,7 +17,7 @@ Creates a new user account and returns the user's information with authenticatio
 * Require Authentication: false
 * Request
   * Method: POST
-  * Route path: /api/auth/register
+  * Route path: /api/auth/signup
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -49,7 +49,6 @@ Creates a new user account and returns the user's information with authenticatio
         "profile_image_url": null,
         "created_at": "2024-01-15T10:30:00Z"
       },
-      "token": "xyzabc456wxyyzsthvrst8796ruiv..."
     }
     ```
 
@@ -123,7 +122,6 @@ Logs in a current user with valid credentials and returns the current user's inf
         "profile_image_url": null,
         "created_at": "2024-01-15T10:30:00Z"
       },
-      "token": "xyzabc456wxyyzsthvrst8796ruiv..."
     }
     ```
 
@@ -165,7 +163,6 @@ Logs out the current user by invalidating their authentication token.
   * Route path: /api/auth/logout
   * Headers:
     * Content-Type: application/json
-    * Authorization: Bearer JWT_TOKEN
 
 * Successful Response
   * Status Code: 200
@@ -199,8 +196,7 @@ Returns the current user's information if authenticated.
 * Request
   * Method: GET
   * Route path: /api/auth/session
-  * Headers:
-    * Authorization: Bearer JWT_TOKEN
+  * Headers: None required
 
 * Successful Response
   * Status Code: 200
@@ -287,7 +283,6 @@ Updates the current user's profile information.
   * Route path: /api/users/:id
   * Headers:
     * Content-Type: application/json
-    * Authorization: Bearer JWT_TOKEN
   * Body:
 
     ```json
@@ -463,7 +458,6 @@ Creates a new business listing.
   * Route path: /api/businesses
   * Headers:
     * Content-Type: application/json
-    * Authorization: Bearer JWT_TOKEN
   * Body:
 
     ```json
@@ -475,7 +469,7 @@ Creates a new business listing.
       "state": "CA",
       "zip_code": "94102",
       "country": "USA",
-      "phone": "(555) 123-4567",
+      "phone": "555-123-4567",
       "website": "https://johnspizza.com",
       "email": "info@johnspizza.com",
       "price_range": 2,
@@ -543,7 +537,7 @@ Creates a new business listing.
         "address": "Address is required",
         "city": "City is required",
         "state": "State is required",
-        "zip_code": "ZIP code is required",
+        "zip_code": "ZIP code is required", 
         "price_range": "Price range must be between 1 and 4"
       }
     }
@@ -692,7 +686,6 @@ Creates a new review for a business.
   * Route path: /api/businesses/:id/reviews
   * Headers:
     * Content-Type: application/json
-    * Authorization: Bearer JWT_TOKEN
   * Body:
 
     ```json
@@ -763,7 +756,6 @@ Uploads an image for a business.
   * Route path: /api/businesses/:id/images
   * Headers:
     * Content-Type: multipart/form-data
-    * Authorization: Bearer JWT_TOKEN
   * Body: Form data
     * image: [Image file]
     * caption: "Beautiful storefront" (optional)
@@ -809,7 +801,6 @@ Uploads an image for a review.
   * Route path: /api/reviews/:id/images
   * Headers:
     * Content-Type: multipart/form-data
-    * Authorization: Bearer JWT_TOKEN
   * Body: Form data
     * image: [Image file]
     * caption: "Delicious food" (optional)
