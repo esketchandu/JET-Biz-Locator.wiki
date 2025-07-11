@@ -11,7 +11,9 @@ The schema follows relational database best practices with proper normalization,
 ## Database Schema Diagram
 
 *Entity Relationship Diagram showing all tables and their relationships*
-![db_schema_diagram](https://github.com/user-attachments/assets/5e88b6e0-6f2b-4b42-979c-ae8d16b9b5a6)
+
+<img width="1730" height="1796" alt="db_schema_diagram" src="https://github.com/user-attachments/assets/00679317-962d-4f91-ab6a-3fa0ac0a0812" />
+
 
 
 ## Tables
