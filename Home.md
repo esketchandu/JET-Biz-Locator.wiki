@@ -1,6 +1,6 @@
-# 🌟 **?** - Yelp Clone  
+# 🌟 JET Biz Locator!!
 
-Welcome to the **?** Wiki! This project is a Yelp-inspired platform Below you'll find all the documentation needed to understand our application's architecture, features, and development progress.  
+Welcome to the **JET Biz Locator** Wiki! This project is a Yelp-inspired platform Below you'll find all the documentation needed to understand our application's architecture, features, and development progress.  
 
 ---
 
@@ -14,7 +14,7 @@ Welcome to the **?** Wiki! This project is a Yelp-inspired platform Below you'll
 ---
 
 ## 🚀 **Project Overview**  
-**?** is a full-stack web application that allows users to:  
+**JET Biz Locator** is a full-stack web application that allows users to:  
 - Discover and review local businesses (restaurants, cafes, etc.)  
 - Filter businesses by categories, ratings, and location  
 - Create and manage their profiles  
